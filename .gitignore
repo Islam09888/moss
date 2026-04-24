@@ -1,0 +1,7 @@
+# Default ignored files
+/local.properties
+/.gradle/
+/app/build/
+/build/
+*.iml
+.idea/

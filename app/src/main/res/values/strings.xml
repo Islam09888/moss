@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Signature Maker</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_save">Save</string>
+    <string name="label_color">Ink color:</string>
+    <string name="label_stroke">Thickness:</string>
+    <string name="hint_draw">Draw your signature above</string>
+    <string name="empty_signature_message">Please draw your signature first</string>
+    <string name="save_success_message">Signature saved as %1$s</string>
+    <string name="save_error_message">Failed to save signature</string>
+    <string name="permission_denied_message">Storage permission is required to save the signature</string>
+</resources>
